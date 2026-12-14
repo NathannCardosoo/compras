@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 32px 16px;
+    background: linear-gradient(135deg, #fc6601, #e24e00);
+    color: #ffffff;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.cabecalho h1 {
+    font-size: 2rem;
+    margin-bottom: 6px;
+    text-transform: capitalize;
+}
+
+.cabecalho p {
+    font-size: 0.95rem;
+    opacity: 0.92;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: #fa812a;
+    border-radius: 24px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:not([type="checkbox"])::placeholder {
+    color: #999999;
+}
+
+input:not([type="checkbox"]):focus {
+    border-color: #a83800;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.35);
+}
+
+.btn-adicionar {
+    margin-top: 4px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: inherit;
+    background-color: #a83800;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-adicionar:hover {
+    background-color: #8c2e00;
+}
+
+.btn-adicionar:active {
+    transform: scale(0.98);
+}
+
+.secao-lista {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.secao-lista-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.secao-lista h2 {
+    font-size: 1.25rem;
+}
+
+.btn-limpar {
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-limpar:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.secao-lista ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.secao-lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background-color: rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+}
+
+.secao-lista li.lista-vazia {
+    justify-content: center;
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+
+.item-principal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.item-checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #a83800;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.item-nome {
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.item-detalhes {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+.item-comprado .item-nome,
+.item-comprado .item-detalhes {
+    text-decoration: line-through;
+    opacity: 0.65;
+}
+
+.item-acoes {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.btn-qtd,
+.btn-remover {
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-qtd {
+    width: 28px;
+    height: 28px;
+    background-color: rgba(255, 255, 255, 0.22);
+    font-size: 1rem;
+}
+
+.btn-qtd:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.btn-remover {
+    padding: 6px 10px;
+    background-color: rgba(168, 56, 0, 0.85);
+    font-size: 0.82rem;
+}
+
+.btn-remover:hover {
+    background-color: #8c2e00;
+}
+
+.resumo {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background-color: rgba(0, 0, 0, 0.16);
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.05rem;
+}
+
+#valor-total {
+    font-size: 1.35rem;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .cabecalho h1 {
+        font-size: 1.65rem;
+    }
+}
