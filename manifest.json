@@ -3,7 +3,7 @@
     "short_name": "Facilita Compras",
     "description": "Aplicativo de lista de compras para adicionar produtos e calcular o valor total.",
     "lang": "pt-BR",
-    "start_url": "./compras.html",
+    "start_url": "./index.html",
     "scope": "./",
     "display": "standalone",
     "background_color": "#fa812a",
