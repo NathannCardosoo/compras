@@ -2,7 +2,7 @@ const nomeCache = "contador-v1";
 
 const arquivos = [
     "./",
-    "./compras.html",
+    "./index.html",
     "./compras.css",
     "./compras.js",
     "./manifest.json",
